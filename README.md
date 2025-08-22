@@ -1,3 +1,5 @@
-Examples of css code
-Pseudo classes
-Pseudo elements
+Code examples of:
+
+- css floats (old way)
+- flexboxes
+- css grid
